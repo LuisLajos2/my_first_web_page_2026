@@ -6,3 +6,5 @@ This is the repository for the activity III.
 
 - Added the basic structire to the html file.
 - Added footer and header.
+- Added images for content section.
+- Added content and menu.
